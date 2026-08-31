@@ -1,0 +1,31 @@
+{
+  "task_id": "MS_SSA_HGCN_V22_PROTOCOL_ALIGNED_BASELINE_REPRODUCTION_V1",
+  "source_zip_sha256": "B5A9A8DAF8366C7384A436E62D5694A3E34C11128459EB787B880E6E6F54A4CF",
+  "input_reproduction_status": "BLOCKED",
+  "blocked_reason": "BLOCKED_FROM_CLAIMING_EXACT_MS_SSA_HGCN_BASELINE: raw multichannel EEG time-series (B,1,18,T) required by MS-SSA-HGCN is unavailable in the read-only V2_2_FULL_PACKAGE (only lossy log-magnitude STFT (53,18,70) + FC (53,18,18) present); raw CHB-MIT EDF source on absent F: drive; STFT is magnitude-only (no phase) so raw input cannot be reconstructed.",
+  "architecture_fidelity": "NOT_EVALUATED (gate blocks before adaptation; would be HIGH only with raw input)",
+  "v22_read_only_preserved": true,
+  "v22_root": "E:\\seizure pred\\V2_2_FULL_PACKAGE",
+  "fold_count": 117,
+  "pilot_fold_candidate": "chb01_event03",
+  "pilot_pass": false,
+  "train_only_normalization": true,
+  "test_used_for_tuning": false,
+  "checkpoint_reload_pass": false,
+  "prediction_identity_pass": false,
+  "resume_pass": false,
+  "ready_for_full_training": false,
+  "original_model_input": "(B,1,18,T) raw EEG time series, T=1280 (5s@256Hz); internal wavelet/SSM front-end",
+  "v22_available_input": "stft (53,18,70) log-magnitude + fc (53,18,18); NO raw EEG",
+  "source_audit": "COMPLETE",
+  "v22_protocol_audit": "COMPLETE (117 folds verified, preictal 30min, SPH 5min, 4h exclusion, 1:1 test neg)",
+  "docs_generated": [
+    "docs/MS_SSA_HGCN_ORIGINAL_IMPLEMENTATION_AUDIT.md",
+    "docs/V22_PROTOCOL_AUDIT_FOR_MS_SSA_HGCN.md",
+    "docs/MS_SSA_HGCN_V22_COMPATIBILITY_MATRIX.md",
+    "docs/MS_SSA_HGCN_V22_INPUT_GATE.md",
+    "docs/MS_SSA_HGCN_V22_REPRODUCTION_REPORT.md"
+  ],
+  "audit_json": "audits/ms_ssa_hgcn_v22_audit.json",
+  "v22_key_protocol_sha256_baseline": "audits/V22_KEY_PROTOCOL_SHA256_BASELINE.json"
+}

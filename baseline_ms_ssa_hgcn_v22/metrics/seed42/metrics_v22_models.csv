@@ -1,0 +1,2 @@
+﻿seed,model,n_folds,n_cases,macro_case_roc_auc,macro_case_average_precision,macro_case_pr_auc,macro_case_balanced_accuracy,event_weighted_roc_auc,event_weighted_average_precision,event_weighted_pr_auc
+42,MS_SSA_HGCN_STFT_V22,117,22,0.771463,0.764642,0.761144,0.686926,0.801239,0.795254,0.79169

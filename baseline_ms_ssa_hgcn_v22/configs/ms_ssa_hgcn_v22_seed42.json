@@ -1,0 +1,30 @@
+{
+  "task_id": "MS_SSA_HGCN_V22_STFT_NATIVE_METHOD_REPRODUCTION_V3",
+  "model": "MS_SSA_HGCN_STFT_V22",
+  "description": "STFT-native, protocol-aligned reimplementation of MS-SSA-HGCN",
+  "seed": 42,
+  "device": "cuda",
+  "batch": 64,
+  "parallel": 1,
+  "lr": 0.001,
+  "weight_decay": 0.0005,
+  "lr_step": 20,
+  "lr_gamma": 0.1,
+  "epochs": 60,
+  "early_stop_patience": 8,
+  "optimizer": "adam",
+  "scheduler": "stepLR_step20_gamma0.1",
+  "loss": "CrossEntropyLoss",
+  "class_balance": "WeightedRandomSampler_TRAIN_ONLY",
+  "normalization": "TRAIN_ONLY_per_fold",
+  "model_config": {
+    "feature_dim": 96,
+    "input_channels": 18,
+    "num_bands": 5,
+    "freq_bins": 70,
+    "steps": 53,
+    "feature_dim_band": 27
+  },
+  "input": "V2.2 STFT (53,18,70)",
+  "git_notes": "SOURCE-FAITHFUL author optimizer/scheduler + V2.2 DEV-based checkpoint selection"
+}

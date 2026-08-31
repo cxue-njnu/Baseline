@@ -1,0 +1,8 @@
+{
+  "configs\\\\resolved_config.json": "0f447f61ff23164bdc4a562501abbff9b22df9b5dd2a0a97cf29bbdac165e5ce",
+  "v2_2_literature_aligned\\\\manifests\\\\fold_summary_v2_2.csv": "5bba353033fd442dd7aacbc86383f2396e5f8578c68f495bc3a103f268676cfa",
+  "v2_2_literature_aligned\\\\folds\\\\patient_event_loso\\\\chb01_event03\\\\fold_manifest.json": "88dd1f02070150706133a470b837b41399764cba575172dc2ab9201368a8f30c",
+  "v2_2_literature_aligned\\\\folds\\\\patient_event_loso\\\\chb01_event03\\\\train.csv": "943eb3339aa27223c577085bc33ea4148e309b50060198b418271174c4f377bf",
+  "v2_2_literature_aligned\\\\folds\\\\patient_event_loso\\\\chb01_event03\\\\dev.csv": "ed73ac5034d8d94d45f2f26b1058372eee5b785362d5bda5c4df7c50e5d55b6d",
+  "v2_2_literature_aligned\\\\folds\\\\patient_event_loso\\\\chb01_event03\\\\test.csv": "4832baed660d0e7927481b2eceebaaf8fbe05be469ac85b88b7b2a65d47d6fbb"
+}

@@ -1,0 +1,2 @@
+﻿seed,model,n_folds,n_cases,macro_case_roc_auc,macro_case_average_precision,macro_case_pr_auc,macro_case_balanced_accuracy,event_weighted_roc_auc,event_weighted_average_precision,event_weighted_pr_auc
+42,SEIZURE_CNN_V22,117,22,0.81996,0.82021,0.81443,0.7011,0.835421,0.836073,0.829957

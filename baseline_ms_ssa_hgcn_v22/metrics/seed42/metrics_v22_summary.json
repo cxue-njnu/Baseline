@@ -1,0 +1,33 @@
+{
+  "seed": 42,
+  "results_dir": "E:\\seizure pred\\baseline_ms_ssa_hgcn_v22\\runs\\seed42\\results",
+  "completed_result_files": 112,
+  "all_fold_target": 117,
+  "failed_folds_auc0": 5,
+  "counted_folds": 117,
+  "folds_parsed": 117,
+  "skipped_files": 0,
+  "auc_mismatch_count": 0,
+  "threshold": 0.5,
+  "models": {
+    "MS_SSA_HGCN_STFT_V22": {
+      "seed": 42,
+      "model": "MS_SSA_HGCN_STFT_V22",
+      "n_folds": 117,
+      "n_cases": 22,
+      "macro_case_roc_auc": 0.771463,
+      "macro_case_average_precision": 0.764642,
+      "macro_case_pr_auc": 0.761144,
+      "macro_case_balanced_accuracy": 0.686926,
+      "event_weighted_roc_auc": 0.801239,
+      "event_weighted_average_precision": 0.795254,
+      "event_weighted_pr_auc": 0.79169
+    }
+  },
+  "notes": {
+    "metric_policy": "FULL-117 framework (owner decision): failed folds (no DONE / no predictions) are counted as AUC=0, AP=0, PR=0; their log-loss & threshold metrics are None.",
+    "average_precision": "step-wise AP",
+    "pr_auc": "trapezoidal area under grouped PR curve",
+    "test_logits": "historical field name; actual field stores sigmoid probabilities"
+  }
+}
